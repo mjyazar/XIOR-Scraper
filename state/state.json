@@ -2,9 +2,9 @@
   "last_heartbeat": "2026-11-29T14:56:11Z",
   "targets": {
     "zernike-long": {
-      "consecutive_errors": 111,
+      "consecutive_errors": 114,
       "last_available": "2026-08-18T09:27:48Z",
-      "last_check": "2026-11-29T22:02:45Z",
+      "last_check": "2026-11-30T03:13:15Z",
       "last_detail": "unexpected upstream: {'185181': {'errorCode': 204, 'errorMessage': 'Unknown error'}}",
       "last_error": "BROKEN: unexpected upstream: {'185181': {'errorCode': 204, 'errorMessage': 'Unknown error'}}",
       "last_good_check": "2026-11-20T12:11:30Z",
@@ -15,7 +15,7 @@
         "#3-173 | Comfy | 21m2 | EUR 816/mo | from 01/10/2026 | [Notice Unrented]"
       ],
       "page_id": "1119",
-      "page_scrape_error": null,
+      "page_scrape_error": "page fetch failed (status=403, bytes=1665)",
       "rate_limited_until": null,
       "ratelimit_streak": 0,
       "room_type_ids": [
@@ -26,9 +26,9 @@
       "semester_id": ""
     },
     "zernike-short": {
-      "consecutive_errors": 56,
+      "consecutive_errors": 59,
       "last_available": "2026-11-25T10:26:30Z",
-      "last_check": "2026-11-29T22:03:19Z",
+      "last_check": "2026-11-30T03:13:46Z",
       "last_detail": "unexpected upstream: {'185180': {'errorCode': 204, 'errorMessage': 'Unknown error'}}",
       "last_error": "BROKEN: unexpected upstream: {'185180': {'errorCode': 204, 'errorMessage': 'Unknown error'}}",
       "last_good_check": "2026-11-25T10:26:30Z",
@@ -39,7 +39,7 @@
         "#1-016 | Comfy | 19m2 | EUR 1369.99-1431.21/mo | from 01/12/2026"
       ],
       "page_id": "1118",
-      "page_scrape_error": null,
+      "page_scrape_error": "page fetch failed (status=403, bytes=1610)",
       "rate_limited_until": null,
       "ratelimit_streak": 0,
       "room_type_ids": [
