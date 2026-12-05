@@ -1,10 +1,10 @@
 {
-  "last_heartbeat": "2026-12-03T19:04:18Z",
+  "last_heartbeat": "2026-12-05T01:15:53Z",
   "targets": {
     "zernike-long": {
-      "consecutive_errors": 140,
+      "consecutive_errors": 143,
       "last_available": "2026-08-18T09:27:48Z",
-      "last_check": "2026-12-04T18:34:16Z",
+      "last_check": "2026-12-05T01:18:51Z",
       "last_detail": "unexpected upstream: {'185181': {'errorCode': 204, 'errorMessage': 'Unknown error'}}",
       "last_error": "BROKEN: unexpected upstream: {'185181': {'errorCode': 204, 'errorMessage': 'Unknown error'}}",
       "last_good_check": "2026-11-20T12:11:30Z",
@@ -26,13 +26,13 @@
       "semester_id": ""
     },
     "zernike-short": {
-      "consecutive_errors": 3,
+      "consecutive_errors": 6,
       "last_available": "2026-12-04T09:58:46Z",
-      "last_check": "2026-12-04T18:34:53Z",
-      "last_detail": "unexpected upstream: {'185180': {'errorCode': 204, 'errorMessage': 'Unknown error'}}",
-      "last_error": "BROKEN: unexpected upstream: {'185180': {'errorCode': 204, 'errorMessage': 'Unknown error'}}",
+      "last_check": "2026-12-05T01:19:25Z",
+      "last_detail": "http 403",
+      "last_error": "ERROR: http 403",
       "last_good_check": "2026-12-04T09:58:46Z",
-      "last_outcome": "BROKEN",
+      "last_outcome": "ERROR",
       "last_page_scrape": "2026-12-04T09:54:39Z",
       "last_unit_count": 1,
       "last_units": [
