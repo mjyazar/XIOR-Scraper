@@ -2,14 +2,14 @@
   "last_heartbeat": "2026-12-06T04:16:12Z",
   "targets": {
     "zernike-long": {
-      "consecutive_errors": 163,
+      "consecutive_errors": 167,
       "last_available": "2026-08-18T09:27:48Z",
-      "last_check": "2026-12-06T13:38:37Z",
+      "last_check": "2026-12-06T21:31:54Z",
       "last_detail": "unexpected upstream: {'185181': {'errorCode': 204, 'errorMessage': 'Unknown error'}}",
       "last_error": "BROKEN: unexpected upstream: {'185181': {'errorCode': 204, 'errorMessage': 'Unknown error'}}",
       "last_good_check": "2026-11-20T12:11:30Z",
       "last_outcome": "BROKEN",
-      "last_page_scrape": "2026-12-06T13:34:29Z",
+      "last_page_scrape": "2026-12-06T21:29:31Z",
       "last_unit_count": 0,
       "last_units": [
         "#3-173 | Comfy | 21m2 | EUR 816/mo | from 01/10/2026 | [Notice Unrented]"
@@ -26,14 +26,14 @@
       "semester_id": ""
     },
     "zernike-short": {
-      "consecutive_errors": 26,
+      "consecutive_errors": 30,
       "last_available": "2026-12-04T09:58:46Z",
-      "last_check": "2026-12-06T13:39:04Z",
+      "last_check": "2026-12-06T21:32:25Z",
       "last_detail": "unexpected upstream: {'185180': {'errorCode': 204, 'errorMessage': 'Unknown error'}}",
       "last_error": "BROKEN: unexpected upstream: {'185180': {'errorCode': 204, 'errorMessage': 'Unknown error'}}",
       "last_good_check": "2026-12-04T09:58:46Z",
       "last_outcome": "BROKEN",
-      "last_page_scrape": "2026-12-06T13:35:03Z",
+      "last_page_scrape": "2026-12-06T21:30:04Z",
       "last_unit_count": 1,
       "last_units": [
         "#1-180 | Comfy | 21m2 | EUR 1369.99-1431.21/mo | from 01/12/2026 | [Vacant Unrented Not Ready]"
