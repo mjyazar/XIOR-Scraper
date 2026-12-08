@@ -2,9 +2,9 @@
   "last_heartbeat": "2026-12-08T12:33:46Z",
   "targets": {
     "zernike-long": {
-      "consecutive_errors": 182,
+      "consecutive_errors": 185,
       "last_available": "2026-08-18T09:27:48Z",
-      "last_check": "2026-12-08T12:36:35Z",
+      "last_check": "2026-12-08T23:47:16Z",
       "last_detail": "unexpected upstream: {'185181': {'errorCode': 204, 'errorMessage': 'Unknown error'}}",
       "last_error": "BROKEN: unexpected upstream: {'185181': {'errorCode': 204, 'errorMessage': 'Unknown error'}}",
       "last_good_check": "2026-11-20T12:11:30Z",
@@ -26,9 +26,9 @@
       "semester_id": ""
     },
     "zernike-short": {
-      "consecutive_errors": 45,
+      "consecutive_errors": 48,
       "last_available": "2026-12-04T09:58:46Z",
-      "last_check": "2026-12-08T12:37:08Z",
+      "last_check": "2026-12-08T23:47:49Z",
       "last_detail": "unexpected upstream: {'185180': {'errorCode': 204, 'errorMessage': 'Unknown error'}}",
       "last_error": "BROKEN: unexpected upstream: {'185180': {'errorCode': 204, 'errorMessage': 'Unknown error'}}",
       "last_good_check": "2026-12-04T09:58:46Z",
