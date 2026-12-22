@@ -2,9 +2,9 @@
   "last_heartbeat": "2026-12-22T02:16:24Z",
   "targets": {
     "zernike-long": {
-      "consecutive_errors": 306,
+      "consecutive_errors": 309,
       "last_available": "2026-08-18T09:27:48Z",
-      "last_check": "2026-12-22T02:19:22Z",
+      "last_check": "2026-12-22T09:01:55Z",
       "last_detail": "http 403",
       "last_error": "ERROR: http 403",
       "last_good_check": "2026-11-20T12:11:30Z",
@@ -26,9 +26,9 @@
       "semester_id": ""
     },
     "zernike-short": {
-      "consecutive_errors": 169,
+      "consecutive_errors": 172,
       "last_available": "2026-12-04T09:58:46Z",
-      "last_check": "2026-12-22T02:19:59Z",
+      "last_check": "2026-12-22T09:02:34Z",
       "last_detail": "http 403",
       "last_error": "ERROR: http 403",
       "last_good_check": "2026-12-04T09:58:46Z",
